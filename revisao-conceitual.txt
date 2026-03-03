@@ -1,0 +1,16 @@
+O que é uma variável?
+R: é um simbolon nome ou caracteristica que pode assumir diferentes valores dentro de um contexto
+Diferença entre let, var e const.
+R: o escopo (onde a variael é acessivel), e a mutabilidade(se ela poe mudar o valor)
+O que é uma função?
+R: é um bloco de codigo projetado para realizar uma tarefa específica que só é executado quando é chamado
+O que é um array?
+R: umaestrutura de dados fundamental usada para armazenar uma coleção ordenada de elementos em uma unica variavel
+O que é um objeto?
+R:uma estrutrura de dados fundamental, composta por uma coleção de pares chave-valor que representam entidades do mundo real.
+O que é uma condição (if/else)?
+R:é uma estrutura de controle fluxo fundamental na programação que permite ao computador tomr decisoes
+O que é um laço de repetição?
+R: é uma estrutura de controle usada para executar um bloco de codigo enquanto uma determinada condição for verdadeira
+O que é JSON?
+R: é um formato leve de intercâmbio de dados, baseado em texto, usado para armazenar e transportar informações
